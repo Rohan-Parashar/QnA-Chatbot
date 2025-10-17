@@ -1,0 +1,38 @@
+# Python
+venv/
+ENV_DIR/
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+*.egg-info/
+
+# Virtual environment folders
+Backend/venv/
+Backend/ENV_DIR/
+
+# Chroma DB and large artifacts
+chroma_db/
+chroma.sqlite3
+*.db
+
+# Node / front-end
+Frontend/node_modules/
+Frontend/build/
+Frontend/.cache/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+thumbs.db
+
+# dotenv
+.env
+
+# Logs
+*.log
